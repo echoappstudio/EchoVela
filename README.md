@@ -35,10 +35,9 @@
 ## Install
 
 1. Download `EchoVela.zip` from the [latest release](https://github.com/echoappstudio/EchoVela/releases/latest) and unzip it.
-2. Drag **EchoVela** into **Applications** (choose **Replace** when updating), then open it from there.
-3. If macOS blocks it, open **System Settings → Privacy & Security** and choose **Open Anyway**. (Builds aren't notarized by Apple yet, so macOS asks on first launch.)
-4. EchoVela appears in the menu bar as a sun. To use your keyboard's brightness and volume keys on your monitors, allow EchoVela in **System Settings → Privacy & Security → Accessibility** when it asks. The sliders, presets and your own shortcuts work without it.
-5. **Updates install themselves.** EchoVela 0.3.0 is the first version under this name and a fresh install, so it doesn't update an old copy. If you used the earlier version, delete it and its Accessibility entry first. If the brightness keys stop working after an update, remove the old EchoVela entry from the Accessibility list and turn on the new one.
+2. Drag **EchoVela** into **Applications**, then open it from there. It is signed and notarized by Apple.
+3. EchoVela appears in the menu bar as a sun. To use your keyboard's brightness and volume keys on your monitors, allow EchoVela in **System Settings → Privacy & Security → Accessibility** when it asks. The sliders, presets and your own shortcuts work without it.
+4. **Updates install themselves.** If the brightness keys stop working after an update, remove the old EchoVela entry from the Accessibility list and turn on the new one.
 
 You need an Apple Silicon Mac with macOS 26 or later.
 
@@ -72,7 +71,7 @@ EchoVela keeps no other files.
 
 ## Privacy
 
-Everything runs on your Mac. EchoVela has no account, no analytics, and doesn't connect to the internet.
+Everything runs on your Mac. EchoVela has no account and no analytics. The only thing it sends online is the check for a new version of itself, with GitHub.
 
 <details>
 <summary>Build and test</summary>
